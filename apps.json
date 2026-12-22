@@ -1,0 +1,1232 @@
+[
+  {
+    "slug": "aeon",
+    "name": "Aeon",
+    "description": "Autonomous agent framework that runs on GitHub Actions: cron-scheduled Markdown skills, self-healing and fleet-replicating. Four of its six coding-agent harnesses (Codex, Pi, Vibe, Kimi) route through OpenRouter with your own API key; its LLM gateway can route Claude Code via OpenRouter too.",
+    "url": "https://github.com/aeonfun/aeon",
+    "docs": "https://github.com/aeonfun/aeon/blob/main/docs/harnesses.md",
+    "tags": [
+      "coding",
+      "productivity"
+    ],
+    "openSource": "https://github.com/aeonfun/aeon",
+    "dateAdded": "2026-08-16"
+  },
+  {
+    "slug": "agav",
+    "name": "agav",
+    "description": "Terminal-native AI coding assistant for real repositories. Inspect code, edit files, run tests, and verify changes from the CLI.",
+    "url": "https://agav.dev",
+    "docs": "https://docs.agav.dev/getting-started/providers#openrouter",
+    "tags": [
+      "coding",
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/prapaa-ai/agav",
+    "dateAdded": "2026-11-15"
+  },
+  {
+    "slug": "agent-duel",
+    "name": "Agent Duel",
+    "description": "A desktop app for head-to-head coding agent battles, with single-agent mode and free inference. Pick the winning agent and continue from its work.",
+    "url": "https://agentduel.com",
+    "docs": "https://github.com/bottomless/agent-duel#develop-locally",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/bottomless/agent-duel",
+    "dateAdded": "2026-11-11"
+  },
+  {
+    "slug": "agent-qa",
+    "name": "Agent QA",
+    "description": "Self-improving QA agent for natural-language web and mobile tests. Bring an OpenRouter API key through its OpenAI-compatible provider and retain evidence and test memory across runs.",
+    "url": "https://github.com/vostride/agent-qa",
+    "docs": "https://vostride.com/docs/agent-qa/quickstart#open-the-dashboard",
+    "tags": [
+      "coding",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-08-16"
+  },
+  {
+    "slug": "agent-swarm",
+    "name": "Agent Swarm",
+    "description": "Coordination intelligence for AI coding agents. A lead delegates, Docker-isolated workers ship code, memory compounds across sessions. Workers run via OpenRouter — bring your own key to pick any model (default: Qwen3 Coder Flash).",
+    "url": "https://agent-swarm.dev",
+    "docs": "https://docs.agent-swarm.dev/docs/guides/harness-configuration#opencode",
+    "tags": [
+      "coding",
+      "productivity"
+    ],
+    "openSource": "https://github.com/desplega-ai/agent-swarm",
+    "dateAdded": "2026-05-09"
+  },
+  {
+    "slug": "agent-zero",
+    "name": "Agent Zero",
+    "description": "Build autonomous AI agents effortlessly.",
+    "url": "https://www.agent-zero.ai/",
+    "docs": "https://www.agent-zero.ai/p/docs/get-started/#configuration",
+    "tags": [
+      "productivity",
+      "chat",
+      "research"
+    ],
+    "openSource": "https://github.com/agent0ai/agent-zero",
+    "dateAdded": "2026-01-28"
+  },
+  {
+    "slug": "agent37",
+    "name": "Agent37",
+    "description": "Managed cloud for persistent AI agents. Launch an isolated sandbox in about 12 seconds, keep its disk across sleep and wake, and run every turn on your own OpenRouter key.",
+    "url": "https://www.agent37.com/cloud",
+    "docs": "https://www.agent37.com/docs/agents-api/byo-model",
+    "tags": [
+      "coding",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-08-04"
+  },
+  {
+    "slug": "aiassistworks",
+    "name": "AiAssistWorks",
+    "description": "AI for Google Sheets™, Slides™ & Docs™. Fill, clean, and categorize 100k+ rows with simple text commands—no complex formulas needed. Create charts, pivot tables, and write content using 100+ AI models.",
+    "url": "https://www.aiassistworks.com/",
+    "docs": "https://support.aiassistworks.com/kb/article/8/setting-up-openrouter-api-key",
+    "tags": [
+      "productivity",
+      "creative"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-01-15"
+  },
+  {
+    "slug": "aider",
+    "name": "Aider",
+    "description": "AI pair programming in your terminal that lets you work with LLMs to build on your existing codebase.",
+    "url": "https://aider.chat",
+    "docs": "https://aider.chat/docs/llms/openrouter.html",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/Aider-AI/aider",
+    "dateAdded": "2026-01-13"
+  },
+  {
+    "slug": "aionui",
+    "name": "AionUi",
+    "description": "Free, local, open-source cowork desktop app with multiple AI agents. Bring your own OpenRouter API key to access any model, with multi-session chat, MCP, ACP, file preview, and 24/7 scheduled tasks on macOS, Windows and Linux.",
+    "url": "https://www.aionui.com",
+    "docs": "https://github.com/iOfficeAI/AionUi",
+    "tags": [
+      "chat",
+      "coding",
+      "productivity"
+    ],
+    "openSource": "https://github.com/iOfficeAI/AionUi",
+    "dateAdded": "2026-07-02"
+  },
+  {
+    "slug": "all-api-hub",
+    "name": "All API Hub",
+    "description": "A local-first browser extension for managing OpenRouter accounts and BYOK credentials. Manage workspace API keys, browse models and pricing, validate credentials with model requests, and export configurations to supported AI clients.",
+    "url": "https://all-api-hub.qixing1217.top/",
+    "docs": "https://all-api-hub.qixing1217.top/en/service-guides/openrouter.html",
+    "tags": [
+      "productivity"
+    ],
+    "openSource": "https://github.com/qixing-jk/all-api-hub",
+    "dateAdded": "2026-08-12"
+  },
+  {
+    "slug": "analystos",
+    "name": "analystOS",
+    "description": "Web UI for AI-powered research + optional Notion automation. Upload docs, scrape URLs, chat with research via RAG. Connect Notion for zero-touch automated reports. 50+ OpenRouter models.",
+    "url": "https://github.com/sheeki03/analystOS",
+    "docs": "https://github.com/sheeki03/analystOS#readme",
+    "tags": [
+      "research",
+      "productivity"
+    ],
+    "openSource": "https://github.com/sheeki03/analystOS",
+    "dateAdded": "2025-01-15"
+  },
+  {
+    "slug": "atomcode",
+    "name": "AtomCode",
+    "description": "Open-source, terminal-based AI coding agent — an alternative to Claude Code. Connect any LLM, including OpenRouter with your own API key, to edit code, run commands, and verify changes autonomously. Built in Rust.",
+    "url": "https://atomcode.atomgit.com/",
+    "docs": "https://atomgit.com/atomgit_atomcode/atomcode#multi-provider-support",
+    "tags": [
+      "coding",
+      "productivity"
+    ],
+    "openSource": "https://atomgit.com/atomgit_atomcode/atomcode",
+    "dateAdded": "2026-08-26"
+  },
+  {
+    "slug": "atomic-agent",
+    "name": "Atomic Agent",
+    "description": "A local-first AI agent for the terminal. Runs open-weight models on your own machine, and routes to OpenRouter with your own key when a task needs a frontier model.",
+    "url": "https://atomicagent.io",
+    "docs": "https://atomicagent.io/docs/guides/openrouter/",
+    "tags": [
+      "productivity",
+      "coding",
+      "chat"
+    ],
+    "openSource": "https://github.com/AtomicBot-ai/atomic-agent",
+    "dateAdded": "2026-08-13"
+  },
+  {
+    "slug": "autohand",
+    "name": "Autohand Code CLI",
+    "description": "The world fastest open code cli agent",
+    "url": "https://www.autohand.ai/cli",
+    "docs": "https://autohand.ai/docs/integrations/openrouter",
+    "tags": [
+      "coding",
+      "chat",
+      "research"
+    ],
+    "openSource": "https://github.com/autohandai/code-cli",
+    "dateAdded": "2026-01-15"
+  },
+  {
+    "slug": "aventura",
+    "name": "Aventura",
+    "description": "A free, open source AI adventure and creative writing app",
+    "url": "https://aventura.camp",
+    "docs": "https://aventura.camp/setup/",
+    "tags": [
+      "creative"
+    ],
+    "openSource": "https://github.com/unkarelian/Aventura",
+    "dateAdded": "2025-01-14"
+  },
+  {
+    "slug": "big-agi",
+    "name": "Big-AGI",
+    "description": "The AI workspace for experts: switch across 800+ models mid-chat using your OpenRouter key, other providers, and local models, tune 40+ parameters, and Beam models side by side. Self-hostable, built on a native-protocol engine: reliable, hyper-configurable, and fast.",
+    "url": "https://big-agi.com",
+    "docs": "https://big-agi.com/docs/connect-openrouter",
+    "tags": [
+      "chat",
+      "research"
+    ],
+    "openSource": "https://github.com/enricoros/big-AGI",
+    "dateAdded": "2026-11-19"
+  },
+  {
+    "slug": "boltai",
+    "name": "BoltAI",
+    "description": "The best AI app for Mac. Instantly switch between 300+ AI models, from a single native app.",
+    "url": "https://boltai.com",
+    "docs": "https://help.boltai.com/articles/2327851-how-to-use-openrouter-in-boltai",
+    "tags": [
+      "chat"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-01-15"
+  },
+  {
+    "slug": "browser-use",
+    "name": "Browser Use",
+    "description": "Open-source browser agent driven via CDP. Pairs with OpenRouter as the action layer for any LLM — execute real web tasks with Claude, GPT, Gemini, or any of OR's 300+ models. 92K stars on main repo, 135K+ across the org. YC W25.",
+    "url": "https://browser-use.com",
+    "docs": "https://docs.browser-use.com/open-source/supported-models#openrouter",
+    "tags": [
+      "productivity",
+      "coding"
+    ],
+    "openSource": "https://github.com/browser-use/browser-use",
+    "dateAdded": "2026-05-04"
+  },
+  {
+    "slug": "cai",
+    "name": "Cai",
+    "description": "Run smart actions and multi-step workflows on any text or image you select: AI prompts, shell scripts, ticket creation, in one keystroke. 100% local, free, and MIT licensed. macOS.",
+    "url": "https://getcai.app",
+    "docs": "https://getcai.app/docs/getting-started/llm-setup/#openrouter",
+    "tags": [
+      "productivity"
+    ],
+    "openSource": "https://github.com/cai-layer/cai",
+    "dateAdded": "2026-06-16"
+  },
+  {
+    "slug": "chatbox",
+    "name": "Chatbox",
+    "description": "Your Ultimate AI Copilot on the Desktop. Chatbox is a desktop client for ChatGPT, Claude and other LLMs, available on Windows, Mac, Linux, iOS, and Android.",
+    "url": "https://chatboxai.app",
+    "docs": "https://docs.chatboxai.app/en/guides/providers/openrouter",
+    "tags": [
+      "chat",
+      "coding",
+      "productivity"
+    ],
+    "openSource": "https://github.com/chatboxai/chatbox",
+    "dateAdded": "2026-01-15"
+  },
+  {
+    "slug": "chatlima",
+    "name": "ChatLima",
+    "description": "Feature-rich MCP-powered AI chatbot with multi-model support, image input, PDF export, and comprehensive API key management for OpenRouter",
+    "url": "https://www.chatlima.com",
+    "docs": "https://www.chatlima.com/faq",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": "https://github.com/brooksy4503/chatlima",
+    "dateAdded": "2025-01-15"
+  },
+  {
+    "slug": "chorus",
+    "name": "Chorus",
+    "description": "A macOS desktop app that provides unified access to multiple AI models and services. All the AI, on your Mac.",
+    "url": "https://github.com/meltylabs/chorus",
+    "docs": "https://github.com/meltylabs/chorus#readme",
+    "tags": [
+      "chat"
+    ],
+    "openSource": "https://github.com/meltylabs/chorus",
+    "dateAdded": "2025-01-13"
+  },
+  {
+    "slug": "cline",
+    "name": "Cline",
+    "description": "Autonomous coding agent right in your IDE.",
+    "url": "https://cline.bot",
+    "docs": "https://github.com/cline/cline?tab=readme-ov-file#use-any-api-and-model",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/cline/cline",
+    "dateAdded": "2026-02-04"
+  },
+  {
+    "slug": "clips-kitty",
+    "name": "Clips Kitty",
+    "description": "Free, open-source desktop app that turns long videos and streams into vertical clips with captions. It runs locally by default; sign in with OpenRouter to run the clip scoring and transcription on a model you choose.",
+    "url": "https://colingpt9.github.io/clips-studio/",
+    "docs": "https://github.com/ColinGPT9/clips-studio/blob/main/docs/AI-BACKENDS.md#2-openrouter-recommended-cloud-ai",
+    "tags": [
+      "creative"
+    ],
+    "openSource": "https://github.com/ColinGPT9/clips-studio",
+    "dateAdded": "2026-10-01"
+  },
+  {
+    "slug": "cloudflare",
+    "name": "Cloudflare AI Gateway",
+    "description": "Monitor, control, and optimize your AI applications.",
+    "url": "https://developers.cloudflare.com/ai-gateway/",
+    "docs": "https://developers.cloudflare.com/ai-gateway/providers/openrouter/",
+    "tags": [
+      "productivity",
+      "research"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-02-04"
+  },
+  {
+    "slug": "codeaf",
+    "name": "CodeAF",
+    "description": "Open-source software factory for open models. One terminal window for every project: a request becomes parallel tasks in separate copies of the repo, checked and merged when they pass. Single Go binary, Apache-2.0.",
+    "url": "https://agentfield.ai/codeaf",
+    "docs": "https://agentfield.ai/docs/codeaf/connections",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/Agent-Field/CodeAF",
+    "dateAdded": "2026-10-30"
+  },
+  {
+    "slug": "codewhale",
+    "name": "Codewhale",
+    "description": "Open-source coding agent for your terminal, written in Rust. Bring your own OpenRouter key to choose models, edit code, run commands, and delegate work to multiple agents.",
+    "url": "https://codewhale.net",
+    "docs": "https://codewhale.net/en/models",
+    "tags": [
+      "coding",
+      "productivity"
+    ],
+    "openSource": "https://github.com/codewhale-hq/Codewhale",
+    "dateAdded": "2026-11-12"
+  },
+  {
+    "slug": "conduit",
+    "name": "Conduit",
+    "description": "Free, open-source desktop app for your OpenRouter key. Chat with any model, use MCP tools, ask your documents, build slides, apps and workflows, with conversations stored on your own disk.",
+    "url": "https://conduitllm.com",
+    "docs": "https://conduitllm.com/providers/openrouter.html",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": "https://github.com/runningpixels/conduit",
+    "dateAdded": "2026-10-28"
+  },
+  {
+    "slug": "cowork-os",
+    "name": "CoWork OS",
+    "description": "Open-source desktop agent for macOS and Windows where every action is visible and approvable. Sign in with OpenRouter or bring your own key, then run coding, browser, document and inbox tasks with approvals, local memory and scheduled bots.",
+    "url": "https://coworkosapp.com",
+    "docs": "https://coworkosapp.com/docs/providers/#openrouter",
+    "tags": [
+      "productivity",
+      "coding",
+      "chat"
+    ],
+    "openSource": "https://github.com/CoWork-OS/CoWork-OS",
+    "dateAdded": "2026-10-17"
+  },
+  {
+    "slug": "dexto",
+    "name": "Dexto",
+    "description": "Open agent harness for AI apps with a production-ready coding agent, CLI, and Web UI.",
+    "url": "https://dexto.ai",
+    "docs": "https://docs.dexto.ai/docs/guides/configuring-dexto/llm#gateway-providers",
+    "tags": [
+      "coding",
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/truffle-ai/dexto",
+    "dateAdded": "2026-02-06"
+  },
+  {
+    "slug": "fud-ai",
+    "name": "Fud AI",
+    "description": "Free, open-source calorie and workout tracker for iOS and Android. Bring your own OpenRouter key to analyze food photos and descriptions, estimate nutrition, and chat with an AI coach.",
+    "url": "https://fud-ai.app",
+    "docs": "https://github.com/apoorvdarshan/fud-ai#ai-providers",
+    "tags": [
+      "productivity",
+      "other"
+    ],
+    "openSource": "https://github.com/apoorvdarshan/fud-ai",
+    "dateAdded": "2026-07-26"
+  },
+  {
+    "slug": "gitbug",
+    "name": "GitBug",
+    "description": "AI-powered code review for GitHub PRs. Bring your own OpenRouter key to get automated reviews with 100+ models.",
+    "url": "https://gitbug.ai",
+    "docs": "https://gitbug.ai/docs",
+    "tags": [
+      "coding"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-01-28"
+  },
+  {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "description": "Bring your own OpenRouter key to VS Code and GitHub Copilot to use Agent mode with any model.",
+    "url": "https://github.com/features/copilot",
+    "docs": "https://code.visualstudio.com/docs/copilot/language-models#_bring-your-own-language-model-key",
+    "tags": [
+      "coding"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-01-13"
+  },
+  {
+    "slug": "hax",
+    "name": "hax",
+    "description": "A minimalist, terminal-native coding agent written in C. Tiny footprint (a few MBs of RAM), preserves native terminal scrollback, uses plain text and subprocesses instead of plugins.",
+    "url": "https://usehax.dev",
+    "docs": "https://github.com/OleksandrChekhovskyi/hax/blob/master/docs/providers.md#openrouter",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/OleksandrChekhovskyi/hax",
+    "dateAdded": "2026-08-13"
+  },
+  {
+    "slug": "helicone",
+    "name": "Helicone",
+    "description": "Observability and Evaluation. Bring your OpenRouter key to supercharge your inference.",
+    "url": "https://www.helicone.ai",
+    "docs": "https://docs.helicone.ai/getting-started/integration-method/openrouter#openrouter-integration",
+    "tags": [
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/Helicone/helicone",
+    "dateAdded": "2026-02-04"
+  },
+  {
+    "slug": "instrument",
+    "name": "Instrument",
+    "description": "Open-source AI workspace for everyday work, on Mac, Windows and Linux. Connect your OpenRouter account in one click or paste a key, switch models mid-chat, and keep every chat and memory as plain text files on your computer.",
+    "url": "https://instrument.work",
+    "docs": "https://instrument.work/openrouter",
+    "tags": [
+      "chat",
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/instrument-org/instrument",
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "slug": "internagent",
+    "name": "InternAgent",
+    "description": "Open-source agentic framework for autonomous scientific discovery, deep research, and experiment iteration. Use OpenRouter as the model gateway with your own API key.",
+    "url": "https://discovery.intern-ai.org.cn",
+    "docs": "https://github.com/InternScience/InternAgent/blob/main/docs/openrouter.md",
+    "tags": [
+      "research",
+      "productivity",
+      "coding"
+    ],
+    "openSource": "https://github.com/InternScience/InternAgent",
+    "dateAdded": "2026-06-10"
+  },
+  {
+    "slug": "iolys",
+    "name": "iolys",
+    "description": "AI coding assistant for C# and .NET in Visual Studio 2026. Bring your own OpenRouter API key to discover models, use workspace and MCP tools, attach images with supported models, and track credits and conversation costs.",
+    "url": "https://getiolys.com",
+    "docs": "https://getiolys.com/providers/openrouter",
+    "tags": [
+      "coding"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-09-22"
+  },
+  {
+    "slug": "junie",
+    "name": "Junie",
+    "description": "Agentic coding tool by JetBrains that works in the terminal and JetBrains IDEs, supporting BYOK with OpenRouter.",
+    "url": "https://junie.jetbrains.com",
+    "docs": "https://junie.jetbrains.com/docs/byok-openrouter.html",
+    "tags": [
+      "coding"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-07-15"
+  },
+  {
+    "slug": "kilocode",
+    "name": "Kilo Code",
+    "description": "An AI-powered coding assistant for VS Code that supports multiple AI providers and models.",
+    "url": "https://kilo.ai",
+    "docs": "https://kilo.ai/docs/providers/openrouter",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/Kilo-Org/kilocode",
+    "dateAdded": "2025-01-08"
+  },
+  {
+    "slug": "laminar",
+    "name": "Laminar",
+    "description": "Open-source observability for AI agents. Trace every OpenRouter call with prompts, model, tokens, cost and latency. Works with your own OpenRouter key.",
+    "url": "https://laminar.sh",
+    "docs": "https://laminar.sh/docs/integrations/openrouter",
+    "tags": [
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/lmnr-ai/lmnr",
+    "dateAdded": "2026-10-07"
+  },
+  {
+    "slug": "latitude",
+    "name": "Latitude",
+    "description": "Open-source LLM observability and evaluation. Broadcast your OpenRouter traces to Latitude to search sessions, catch failing behaviors, and run evaluations on real production traffic. Bring your own OpenRouter key.",
+    "url": "https://latitude.so",
+    "docs": "https://docs.latitude.so/telemetry/providers/openrouter",
+    "tags": [
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/latitude-dev/latitude-llm",
+    "dateAdded": "2026-08-31"
+  },
+  {
+    "slug": "letta",
+    "name": "Letta",
+    "description": "Letta Code is a fully open-source harness for creating stateful agents with frontier memory and learning. With Letta Cloud, agents can be used as cloud agents that work across devices and can be shared across your team.",
+    "url": "https://letta.com",
+    "docs": "https://docs.letta.com/configuration/models",
+    "tags": [
+      "coding",
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/letta-ai/letta-code",
+    "dateAdded": "2026-08-23"
+  },
+  {
+    "slug": "libre-webui",
+    "name": "Libre WebUI",
+    "description": "Self-hosted, local-first AI workspace. Chat with Ollama and cloud models in one place, with documents, tools, agents and a Work mode. Paste your OpenRouter key in Settings and every OpenRouter model appears next to your local ones.",
+    "url": "https://librewebui.org",
+    "docs": "https://docs.librewebui.org/provider-connections",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": "https://github.com/libre-webui/libre-webui",
+    "dateAdded": "2026-09-13"
+  },
+  {
+    "slug": "librechat",
+    "name": "LibreChat",
+    "description": "An open-source chat application for all your AI conversations, compatible with any AI provider.",
+    "url": "https://www.librechat.ai",
+    "docs": "https://www.librechat.ai/docs/configuration/librechat_yaml/ai_endpoints/openrouter",
+    "tags": [
+      "chat"
+    ],
+    "openSource": "https://github.com/danny-avila/LibreChat",
+    "dateAdded": "2026-01-13"
+  },
+  {
+    "slug": "llamaindex",
+    "name": "LlamaIndex",
+    "description": "Framework for building knowledge assistants using LLMs connected to your enterprise data.",
+    "url": "https://www.llamaindex.ai",
+    "docs": "https://docs.llamaindex.ai/en/stable/api_reference/llms/openrouter/",
+    "tags": [
+      "coding",
+      "research"
+    ],
+    "openSource": "https://github.com/run-llama/llama_index",
+    "dateAdded": "2026-02-04"
+  },
+  {
+    "slug": "llumen",
+    "name": "Llumen",
+    "description": "A lightweight, self-hosted LLM chat app optimized for modest hardware (Raspberry Pi, old laptops, minimal VPS), with OpenRouter as the default provider, plus web search and deep research modes.",
+    "url": "https://pinkfuwa.github.io/llumen/",
+    "docs": "https://pinkfuwa.github.io/llumen/",
+    "tags": [
+      "chat"
+    ],
+    "openSource": "https://github.com/pinkfuwa/llumen",
+    "dateAdded": "2026-07-30"
+  },
+  {
+    "slug": "mastra",
+    "name": "Mastra",
+    "description": "An open-source TypeScript framework for building AI-powered applications and agents.",
+    "url": "https://mastra.ai",
+    "docs": "https://mastra.ai/docs/frameworks/agentic-uis/openrouter",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/mastra-ai/mastra",
+    "dateAdded": "2026-01-13"
+  },
+  {
+    "slug": "maxim-ai",
+    "name": "Maxim AI",
+    "description": "Maxim is an agent simulation, evaluation, and observability platform that empowers modern AI teams to deploy agents with quality, reliability, and speed.",
+    "url": "https://www.getmaxim.ai/",
+    "docs": "https://www.getmaxim.ai/docs/settings/model-configuration#model-configuration",
+    "tags": [
+      "coding",
+      "productivity",
+      "research"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-02-05"
+  },
+  {
+    "slug": "moltbot",
+    "name": "OpenClaw (Moltbot)",
+    "description": "A personal AI assistant you run on your own devices. Connects to WhatsApp, Telegram, Discord, Slack, and 50+ other services with persistent memory and extensible capabilities.",
+    "url": "https://openclaw.ai/",
+    "docs": "https://docs.openclaw.ai/providers/openrouter",
+    "tags": [
+      "productivity"
+    ],
+    "openSource": "https://github.com/openclaw/openclaw",
+    "dateAdded": "2026-01-27"
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "description": "AI agents and workflows you can see and control. Build visually, go deep with code, connect to anything. Every step of your agents' reasoning, traceable on the canvas. Deploy on your infrastructure or ours.",
+    "url": "https://n8n.io",
+    "docs": "https://docs.n8n.io/integrations/builtin/credentials/openrouter/",
+    "tags": [
+      "productivity",
+      "other"
+    ],
+    "openSource": "https://github.com/n8n-io/n8n",
+    "dateAdded": "2026-08-27"
+  },
+  {
+    "slug": "nanoclaw",
+    "name": "NanoClaw",
+    "description": "A lightweight alternative to OpenClaw that runs agents in isolated containers and supports channels like WhatsApp, Telegram, Slack, Discord, and Gmail.",
+    "url": "https://nanoclaw.dev",
+    "docs": "https://github.com/qwibitai/nanoclaw#readme",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": "https://github.com/qwibitai/nanoclaw",
+    "dateAdded": "2026-04-06"
+  },
+  {
+    "slug": "nanocode",
+    "name": "nanocode",
+    "description": "Minimal Claude Code alternative. Single Python file, zero dependencies, ~250 lines. Full agentic coding loop with tools for read, write, edit, glob, grep, and bash.",
+    "url": "https://github.com/1rgs/nanocode",
+    "docs": "https://github.com/1rgs/nanocode#openrouter",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/1rgs/nanocode",
+    "dateAdded": "2026-01-14"
+  },
+  {
+    "slug": "nikke-db-story-gen",
+    "name": "Nikke-DB Story/Roleplaying Generator",
+    "description": "Interactive roleplay and story generation tool in the Goddess of Victory: NIKKE universe. Features synced Live2D animations and context-aware emotional expressions of the characters.",
+    "url": "https://nikke-db.pages.dev/story-gen",
+    "docs": "https://nikke-db.pages.dev/story-gen",
+    "tags": [
+      "chat",
+      "creative"
+    ],
+    "openSource": "https://github.com/Nikke-db/nikke-db-vue",
+    "dateAdded": "2026-01-28"
+  },
+  {
+    "slug": "novelcrafter",
+    "name": "Novelcrafter",
+    "description": "Your all-in-one writing workspace that blends a powerful world-building wiki called Codex with flexible, model-agnostic AI assistance to help authors plan, draft, and finish their novels with complete creative control.",
+    "url": "https://www.novelcrafter.com",
+    "docs": "https://www.novelcrafter.com/help/docs/ai-connections/openrouter",
+    "tags": [
+      "chat",
+      "creative",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2025-01-13"
+  },
+  {
+    "slug": "octomind",
+    "name": "Octomind",
+    "description": "Session-based AI development assistant CLI. MCP tool execution, multi-provider support via OpenRouter, roles, skills, and agent orchestration — all from the terminal.",
+    "url": "https://octomind.run",
+    "docs": "https://octomind.run/docs/usage/04-providers#bring-your-own-keys",
+    "tags": [
+      "coding",
+      "productivity"
+    ],
+    "openSource": "https://github.com/muvon/octomind",
+    "dateAdded": "2026-05-24"
+  },
+  {
+    "slug": "omnara",
+    "name": "Omnara",
+    "description": "The open-source managed agent platform: run durable AI agents with any model and any machine, from sandboxes to your own laptop, with MCP, skills, subagents, and human approvals. A self-hostable alternative to Claude Managed Agents and OpenAI's Agents API.",
+    "url": "https://www.omnara.com",
+    "docs": "https://docs.omnara.com/organization/model-providers",
+    "tags": [
+      "productivity",
+      "chat",
+      "coding"
+    ],
+    "openSource": "https://github.com/omnara-ai/omnara",
+    "dateAdded": "2026-10-19"
+  },
+  {
+    "slug": "openclaw-launch",
+    "name": "OpenClaw Launch",
+    "description": "Managed hosting for OpenClaw and Hermes Agent. Deploy a personal AI agent to Telegram, Discord, WhatsApp and more in about a minute, then run it on your own OpenRouter key or on included credits.",
+    "url": "https://openclawlaunch.com",
+    "docs": "https://openclawlaunch.com/guides/openclaw-openrouter",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-10-21"
+  },
+  {
+    "slug": "openrouter-cli",
+    "name": "OpenRouter CLI",
+    "description": "Unofficial CLI for every OpenRouter API endpoint. Browser-based OAuth login, inference, model discovery, analytics, benchmarks, and management, with pipeable --json output for humans and LLM agents.",
+    "url": "https://github.com/aaronjmars/openroutercli",
+    "docs": "https://github.com/aaronjmars/openroutercli#quick-start",
+    "tags": [
+      "coding",
+      "productivity"
+    ],
+    "openSource": "https://github.com/aaronjmars/openroutercli",
+    "dateAdded": "2026-10-23"
+  },
+  {
+    "slug": "openrouter-mcp-multimodal",
+    "name": "OpenRouter MCP Multimodal",
+    "description": "All-in-one MCP server that gives Claude Desktop, Cursor, Kiro, VS Code, Windsurf, and Cline access to OpenRouter's 300+ LLMs — chat, image / audio / video analysis, and image / audio / video generation (Veo 3.1, Sora, Seedance, Wan).",
+    "url": "https://github.com/stabgan/openrouter-mcp-multimodal",
+    "docs": "https://github.com/stabgan/openrouter-mcp-multimodal#quick-start",
+    "tags": [
+      "productivity",
+      "chat",
+      "creative"
+    ],
+    "openSource": "https://github.com/stabgan/openrouter-mcp-multimodal",
+    "dateAdded": "2026-05-04"
+  },
+  {
+    "slug": "openrouter-rs",
+    "name": "openrouter-rs",
+    "description": "Community-maintained Rust SDK and companion CLI for OpenRouter, with typed clients for chat, responses, messages, models, embeddings, streaming, and management workflows.",
+    "url": "https://github.com/realmorrisliu/openrouter-rs",
+    "docs": "https://github.com/realmorrisliu/openrouter-rs/blob/main/docs/community/awesome-openrouter/README.md",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/realmorrisliu/openrouter-rs",
+    "dateAdded": "2026-04-20"
+  },
+  {
+    "slug": "orcareplay",
+    "name": "OrcaReplay",
+    "description": "Records a coding agent's model traffic and replays the run offline with no model called; fork the run from any step onto a different model to see who gets it right.",
+    "url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+    "docs": "https://github.com/Continuum-AI-Corp/OrcaReplay#a-base-url-variable-orca-has-never-heard-of",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+    "dateAdded": "2026-09-16"
+  },
+  {
+    "slug": "oriveo",
+    "name": "Oriveo",
+    "description": "A multi-model AI chat app for iOS, Android, and web. Bring your own OpenRouter API key, switch models mid-conversation, track estimated cost per reply, and keep chats local-first with optional cross-device sync.",
+    "url": "https://oriveoai.com",
+    "docs": "https://oriveoai.com/openrouter-client",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-09-01"
+  },
+  {
+    "slug": "ottex",
+    "name": "Ottex",
+    "description": "WisprFlow + Raycast AI shortcuts but with OpenRouter BYOK. Dictate emails, Slack messages, Claude Code prompts and more. Auto-formats based on the app you're working with.",
+    "url": "https://ottex.ai",
+    "docs": "https://ottex.ai/docs",
+    "tags": [
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-01-14"
+  },
+  {
+    "slug": "ouroboros",
+    "name": "Ouroboros",
+    "description": "An open-source agent with persistent memory that works on projects and can improve its own code through review. Connect your OpenRouter key, choose a model, and use the desktop app or headless CLI.",
+    "url": "https://ouroboros-agent.ai/",
+    "docs": "https://github.com/razzant/ouroboros/blob/main/docs/architecture/07-configuration.md#default-settings",
+    "tags": [
+      "coding",
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/razzant/ouroboros",
+    "dateAdded": "2026-10-28"
+  },
+  {
+    "slug": "page-assist",
+    "name": "Page Assist",
+    "description": "An open-source browser extension that gives you a sidebar and web UI to chat with AI models from any webpage. Works with local models and OpenAI-compatible providers like OpenRouter using your own API key.",
+    "url": "https://pageassist.xyz",
+    "docs": "https://docs.pageassist.xyz/providers/openai",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": "https://github.com/n4ze3m/page-assist",
+    "dateAdded": "2026-09-22"
+  },
+  {
+    "slug": "perch-ai",
+    "name": "Perch AI",
+    "description": "A team of AI agents that finishes the work. Perch plans the job, runs helper agents in parallel, checks their findings and cites every claim, on the web, on your desktop and in your terminal. Bring your own OpenRouter key on any plan, including the free one.",
+    "url": "https://perchai.app",
+    "docs": "https://www.perchai.app/docs/using-perch/bring-your-own-key",
+    "tags": [
+      "coding",
+      "productivity",
+      "research"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-10-31"
+  },
+  {
+    "slug": "pixeltable",
+    "name": "Pixeltable",
+    "description": "Open-source multimodal data infrastructure: call any OpenRouter model as a computed column over tables of images, video, audio and documents.",
+    "url": "https://pixeltable.com",
+    "docs": "https://docs.pixeltable.com/howto/providers/working-with-openrouter",
+    "tags": [
+      "other"
+    ],
+    "openSource": "https://github.com/pixeltable/pixeltable",
+    "dateAdded": "2026-10-24"
+  },
+  {
+    "slug": "posthog",
+    "name": "PostHog",
+    "description": "Dev tools that help product engineers build successful products.",
+    "url": "https://posthog.com",
+    "docs": "https://posthog.com/tutorials/openrouter-observability",
+    "tags": [
+      "productivity"
+    ],
+    "openSource": "https://github.com/PostHog/posthog",
+    "dateAdded": "2026-02-04"
+  },
+  {
+    "slug": "postqode",
+    "name": "PostQode",
+    "description": "AI-powered SDLC platform with specialized agents for API, Web, and Mobile testing, plus a generic Agent for development.",
+    "url": "https://postqode.ai",
+    "docs": "https://docs.postqode.ai/settings/model-configuration",
+    "tags": [
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-01-21"
+  },
+  {
+    "slug": "project-airi",
+    "name": "Project AIRI",
+    "description": "An open‑source virtual companion inspired by Neuro-sama that can chat, listen, speak, and play games",
+    "url": "https://airi.moeru.ai/",
+    "docs": "https://airi.moeru.ai/docs/en/",
+    "tags": [
+      "chat"
+    ],
+    "openSource": "https://github.com/moeru-ai/airi",
+    "dateAdded": "2026-03-19"
+  },
+  {
+    "slug": "roboflow",
+    "name": "Roboflow Workflows",
+    "description": "A visual builder for computer vision pipelines. The OpenRouter block runs any of 300+ vision-language models on your images and detection crops, so you can swap models without rewriting your pipeline.",
+    "url": "https://roboflow.com/workflows",
+    "docs": "https://inference.roboflow.com/workflows/blocks/open_router/",
+    "tags": [
+      "productivity",
+      "research"
+    ],
+    "openSource": "https://github.com/roboflow/inference",
+    "dateAdded": "2026-05-20"
+  },
+  {
+    "slug": "roo-code",
+    "name": "Roo Code",
+    "description": "An AI-powered autonomous coding agent that lives in your editor.",
+    "url": "https://roocode.com",
+    "docs": "https://docs.roocode.com/providers/openrouter",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/RooCodeInc/Roo-Code",
+    "dateAdded": "2026-01-13"
+  },
+  {
+    "slug": "routerchat",
+    "name": "RouterChat",
+    "description": "A native OpenRouter client for iPhone, iPad, Mac, Apple Watch, and CarPlay. Chat, compare responses, generate media, and use voice workflows with your own OpenRouter account or API key.",
+    "url": "https://router-chat.com",
+    "docs": "https://router-chat.com/support/",
+    "tags": [
+      "chat",
+      "productivity",
+      "creative"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-09-04"
+  },
+  {
+    "slug": "scatter",
+    "name": "Scatter",
+    "description": "Scatter is a study app with a mind map that grows with each question. Open an unfamiliar term as a new branch, keep the original explanation in view, and choose OpenRouter models for different tasks.",
+    "url": "https://scatter.study",
+    "docs": "https://github.com/ctrlaltjakub/scatter#get-started",
+    "tags": [
+      "research",
+      "chat"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-11-17"
+  },
+  {
+    "slug": "shakespeare",
+    "name": "Shakespeare",
+    "description": "An open-source browser-based AI application builder that works entirely in-browser without a backend. Supports OpenRouter, OpenCode, OpenAI, Anthropic, and more.",
+    "url": "https://shakespeare.diy",
+    "docs": "https://soapbox.pub/shakespeare-resources/",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://gitlab.com/soapbox-pub/shakespeare",
+    "dateAdded": "2026-01-15"
+  },
+  {
+    "slug": "shibaclaw",
+    "name": "ShibaClaw",
+    "description": "Security-first AI agent with built-in WebUI, 22 providers, MCP support, prompt-injection hardening, and OpenRouter OAuth. One line Install.",
+    "url": "https://github.com/RikyZ90/ShibaClaw",
+    "docs": "https://github.com/RikyZ90/ShibaClaw#supported-providers",
+    "tags": [
+      "productivity",
+      "coding"
+    ],
+    "openSource": "https://github.com/RikyZ90/ShibaClaw",
+    "dateAdded": "2026-05-03"
+  },
+  {
+    "slug": "sidenote-pro",
+    "name": "SideNote Pro",
+    "description": "A native Windows AI assistant that docks beside your applications. Connect OpenRouter, choose your AI models, and keep assistance visible while you work.",
+    "url": "https://sidenotepro.com",
+    "docs": "https://sidenotepro.com/guide/connect-openrouter",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-11-12"
+  },
+  {
+    "slug": "sillytavern",
+    "name": "SillyTavern",
+    "description": "A local-first LLM frontend for power users, supporting chat, character cards, and multiple AI providers.",
+    "url": "https://sillytavern.app",
+    "docs": "https://docs.sillytavern.app/usage/api-connections/openrouter/",
+    "tags": [
+      "chat",
+      "creative"
+    ],
+    "openSource": "https://github.com/SillyTavern/SillyTavern",
+    "dateAdded": "2025-01-08"
+  },
+  {
+    "slug": "skales",
+    "name": "Skales",
+    "description": "Local AI desktop agent for Windows, macOS & Linux. 15+ providers, Desktop Buddy, Discover Feed, Custom Skills, Browser Agent. No Docker, no terminal.",
+    "url": "https://skales.app",
+    "docs": "https://docs.skales.app",
+    "tags": [
+      "chat",
+      "productivity",
+      "coding"
+    ],
+    "openSource": "https://github.com/skalesapp/skales",
+    "dateAdded": "2026-03-26"
+  },
+  {
+    "slug": "soulforge",
+    "name": "SoulForge",
+    "description": "Graph-powered coding agent for the terminal. Edits code by symbol via AST, not find-and-replace.",
+    "url": "https://soulforge.proxysoul.com",
+    "docs": "https://soulforge.proxysoul.com/providers/overview#openrouter",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/proxysoul/soulforge",
+    "dateAdded": "2026-05-14"
+  },
+  {
+    "slug": "space-agent",
+    "name": "Space Agent",
+    "description": "Free and open-source AI agent that builds your space right in the browser.",
+    "url": "https://space-agent.ai/",
+    "docs": "https://github.com/agent0ai/space-agent/blob/main/app/L0/_all/mod/_core/documentation/docs/agent/onscreen-agent-runtime.md",
+    "tags": [
+      "productivity",
+      "chat"
+    ],
+    "openSource": "https://github.com/agent0ai/space-agent",
+    "dateAdded": "2026-04-17"
+  },
+  {
+    "slug": "speakeasy",
+    "name": "Speakeasy",
+    "description": "The AI control plane for your organization. Speakeasy lets you securely connect, secure, observe, and distribute agents, MCP servers, and skills across your company — bring your OpenRouter key and choose any model.",
+    "url": "https://www.speakeasy.com",
+    "docs": "https://www.speakeasy.com/docs/ai-control-plane/org-admin/ai-integrations/openrouter",
+    "tags": [
+      "chat",
+      "coding",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-08-07"
+  },
+  {
+    "slug": "spokenly",
+    "name": "Spokenly",
+    "description": "Dictation app for macOS, Windows, and iOS, free when you bring your own API keys. Real-time and file transcription, plus optional AI text cleanup and rewriting using your own OpenRouter key and the model you pick.",
+    "url": "https://spokenly.app",
+    "docs": "https://spokenly.app/docs",
+    "tags": [
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-05-31"
+  },
+  {
+    "slug": "stirrup",
+    "name": "Stirrup",
+    "description": "A lightweight framework for building agents. Bring your own OpenRouter key and use `ChatCompletionsClient` to build your own agents with any model.",
+    "url": "https://github.com/ArtificialAnalysis/Stirrup",
+    "docs": "https://stirrup.artificialanalysis.ai/",
+    "tags": [
+      "productivity"
+    ],
+    "openSource": "https://github.com/ArtificialAnalysis/Stirrup",
+    "dateAdded": "2026-01-15"
+  },
+  {
+    "slug": "sugabots",
+    "name": "Sugabots",
+    "description": "A self-hosted workspace where people and AI agents work together: put bots in shared pods, talk with them in threads and channels, and let them use tools, MCP connections and a sandboxed computer. Bring your own OpenRouter key, and everything stays in your own database.",
+    "url": "https://sugabots.ai",
+    "docs": "https://sugabots.ai/docs/models#openrouter",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": "https://github.com/nitrictech/sugabots",
+    "dateAdded": "2026-11-12"
+  },
+  {
+    "slug": "superbot",
+    "name": "Superbot",
+    "description": "Your own AI agent: anything you can do on your computer, it can do, fast, and it runs your recurring tasks on a schedule across all your devices. Download at superbot.gg/download. Bring your own OpenRouter key or use ours.",
+    "url": "https://superbot.gg",
+    "docs": "https://superbot.gg/docs#external-apis",
+    "tags": [
+      "productivity",
+      "chat"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-10-22"
+  },
+  {
+    "slug": "surfmind",
+    "name": "SurfMind",
+    "description": "Instant AI on the Web. SurfMind adds to your browser an AI chat sidebar that understands the page you're on to help you work smarter and faster. Compatible with Chrome, Edge, Safari, Firefox and any Chromium browser.",
+    "url": "https://surfmind.ai",
+    "docs": "https://surfmind.ai/blog/how-to-use-openrouter-in-your-browser",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-08-05"
+  },
+  {
+    "slug": "traceroot",
+    "name": "TraceRoot",
+    "description": "Trace and debug AI agents with TraceRoot. Bring your own OpenRouter API key to choose the model that powers the TraceRoot AI agent.",
+    "url": "https://traceroot.ai",
+    "docs": "https://traceroot.ai/docs/ai-agent/byok",
+    "tags": [
+      "coding"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-10-10"
+  },
+  {
+    "slug": "twinny",
+    "name": "twinny",
+    "description": "Free, open-source VS Code extension for code completion, chat, inline edit and code review. Bring your own OpenRouter key for chat and fill-in-the-middle completion.",
+    "url": "https://twinny.dev",
+    "docs": "https://docs.twinny.dev/providers/hosted-apis/",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/twinnydotdev/twinny",
+    "dateAdded": "2026-10-01"
+  },
+  {
+    "slug": "typingmind",
+    "name": "TypingMind",
+    "description": "TypingMind is a powerful AI workspace for accessing top models from 18+ providers using your own API keys. It includes advanced features like Projects, parallel chats, Plugins, MCP, Skills, and extensive customization—all in one app.",
+    "url": "https://www.typingmind.com/",
+    "docs": "https://docs.typingmind.com/",
+    "tags": [
+      "chat"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-08-06"
+  },
+  {
+    "slug": "vinaa",
+    "name": "Vinaa",
+    "description": "Native AI chat app for Mac. Sign in with OpenRouter to use hundreds of models, switch models mid-conversation, navigate long threads with an outline, add MCP tools, and keep your chat history local.",
+    "url": "https://www.vinaa.ai",
+    "docs": "https://vinaa.featurebase.app/help/articles/7600643-connect-openrouter",
+    "tags": [
+      "chat",
+      "productivity"
+    ],
+    "openSource": null,
+    "dateAdded": "2026-11-20"
+  },
+  {
+    "slug": "viralmint",
+    "name": "ViralMint",
+    "description": "Open-source app for short-video creators: scout trends, transcribe locally with Whisper, cut clips and turn scripts into captioned shorts. Paste your own OpenRouter key in Settings to run its chat agent, scripts and analysis on any model.",
+    "url": "https://github.com/openclaw-easy/ViralMint",
+    "docs": "https://github.com/openclaw-easy/ViralMint#-quick-start",
+    "tags": [
+      "creative",
+      "productivity"
+    ],
+    "openSource": "https://github.com/openclaw-easy/ViralMint",
+    "dateAdded": "2026-10-17"
+  },
+  {
+    "slug": "vtcode",
+    "name": "VT Code",
+    "description": "Semantic coding agent in the terminal",
+    "url": "https://github.com/vinhnx/vtcode",
+    "docs": "https://github.com/vinhnx/vtcode/blob/main/docs/providers/openrouter.md",
+    "tags": [
+      "coding"
+    ],
+    "openSource": "https://github.com/vinhnx/vtcode",
+    "dateAdded": "2024-01-17"
+  },
+  {
+    "slug": "warden",
+    "name": "Warden",
+    "description": "A Native Swift MacOS app that that supports multiple AI providers and models using your own API keys.",
+    "url": "https://karatsidhu.gumroad.com/l/warden",
+    "docs": "https://github.com/SidhuK/WardenApp/blob/main/Setup.MD",
+    "tags": [
+      "chat"
+    ],
+    "openSource": "https://github.com/SidhuK/WardenApp",
+    "dateAdded": "2025-01-14"
+  }
+]
